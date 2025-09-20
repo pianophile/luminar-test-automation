@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-20T12:19:49 IST" name="Default suite" finished-at="2025-09-20T12:20:01 IST" duration-ms="11411">
+    <groups>
+    </groups>
+    <test started-at="2025-09-20T12:19:49 IST" name="Default test" finished-at="2025-09-20T12:20:01 IST" duration-ms="11411">
+      <class name="testpkg.TestClass">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testpkg.TestClass@4201c465]" started-at="2025-09-20T12:19:49 IST" name="setUp" finished-at="2025-09-20T12:19:57 IST" duration-ms="7258" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initialise()[pri:0, instance:testpkg.TestClass@4201c465]" started-at="2025-09-20T12:19:57 IST" name="initialise" finished-at="2025-09-20T12:19:57 IST" duration-ms="25" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initialise -->
+        <test-method signature="titlePrint()[pri:1, instance:testpkg.TestClass@4201c465]" started-at="2025-09-20T12:19:57 IST" name="titlePrint" finished-at="2025-09-20T12:19:57 IST" duration-ms="33" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- titlePrint -->
+        <test-method is-config="true" signature="initialise()[pri:0, instance:testpkg.TestClass@4201c465]" started-at="2025-09-20T12:19:57 IST" name="initialise" finished-at="2025-09-20T12:19:57 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initialise -->
+        <test-method signature="logoPresent()[pri:2, instance:testpkg.TestClass@4201c465]" started-at="2025-09-20T12:19:57 IST" name="logoPresent" finished-at="2025-09-20T12:19:57 IST" duration-ms="62" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoPresent -->
+        <test-method is-config="true" signature="initialise()[pri:0, instance:testpkg.TestClass@4201c465]" started-at="2025-09-20T12:19:57 IST" name="initialise" finished-at="2025-09-20T12:19:57 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initialise -->
+        <test-method signature="districtSelection()[pri:3, instance:testpkg.TestClass@4201c465]" started-at="2025-09-20T12:19:57 IST" name="districtSelection" finished-at="2025-09-20T12:19:57 IST" duration-ms="135" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- districtSelection -->
+        <test-method is-config="true" signature="initialise()[pri:0, instance:testpkg.TestClass@4201c465]" started-at="2025-09-20T12:19:57 IST" name="initialise" finished-at="2025-09-20T12:19:57 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initialise -->
+        <test-method signature="viewDetailsCall()[pri:4, instance:testpkg.TestClass@4201c465]" started-at="2025-09-20T12:19:57 IST" name="viewDetailsCall" finished-at="2025-09-20T12:19:59 IST" duration-ms="2186" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- viewDetailsCall -->
+        <test-method signature="quickContactFill()[pri:5, instance:testpkg.TestClass@4201c465]" started-at="2025-09-20T12:19:59 IST" name="quickContactFill" finished-at="2025-09-20T12:20:01 IST" duration-ms="1441" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quickContactFill -->
+        <test-method is-config="true" signature="initialise()[pri:0, instance:testpkg.TestClass@4201c465]" started-at="2025-09-20T12:19:59 IST" name="initialise" finished-at="2025-09-20T12:19:59 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initialise -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testpkg.TestClass@4201c465]" started-at="2025-09-20T12:20:01 IST" name="tearDown" finished-at="2025-09-20T12:20:01 IST" duration-ms="198" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testpkg.TestClass -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
